@@ -2,22 +2,11 @@
 % Please edit documentation in R/input.R
 \name{update_numeric_input}
 \alias{update_numeric_input}
-\alias{updateNumericInput}
 \title{Change numeric input value and settings}
 \usage{
 update_numeric_input(
   session,
   input_id,
-  label = NULL,
-  value = NULL,
-  min = NULL,
-  max = NULL,
-  step = NULL
-)
-
-updateNumericInput(
-  session = getDefaultReactiveDomain(),
-  inputId,
   label = NULL,
   value = NULL,
   min = NULL,
@@ -39,8 +28,6 @@ updateNumericInput(
 \item{max}{Maximum value.}
 
 \item{step}{Step size.}
-
-\item{inputId}{the same as \code{input_id}}
 }
 \description{
 Change numeric input value and settings
