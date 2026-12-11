@@ -1,5 +1,18 @@
 # Changelog
 
+## shiny.semantic 0.5.2
+
+- Fixed
+  [`updateSelectInput()`](https://appsilon.github.io/shiny.semantic/reference/updateSelectInput.md)
+  not handling a named list as `choices` correctly.
+
+- [`updateNumericInput()`](https://rdrr.io/pkg/shiny/man/updateNumericInput.html)
+  is now documented as a re-export of
+  [`shiny::updateNumericInput()`](https://rdrr.io/pkg/shiny/man/updateNumericInput.html),
+  so `R CMD check` no longer warns about a documentation mismatch when
+  used with newer versions of shiny that add arguments (such as
+  `placeholder`).
+
 ## [shiny.semantic 0.5.1](https://github.com/Appsilon/shiny.semantic/releases/tag/0.5.1)
 
 CRAN release: 2024-04-05
