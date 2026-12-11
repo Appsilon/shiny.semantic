@@ -110,8 +110,10 @@ All functions that generate or update active `shiny.semantic` objects.
 - [`update_action_button()`](https://appsilon.github.io/shiny.semantic/reference/update_action_button.md)
   [`updateActionButton()`](https://appsilon.github.io/shiny.semantic/reference/update_action_button.md)
   : Change the label or icon of an action button on the client
+- [`reexports`](https://appsilon.github.io/shiny.semantic/reference/reexports.md)
+  [`updateNumericInput`](https://appsilon.github.io/shiny.semantic/reference/reexports.md)
+  : Objects exported from other packages
 - [`update_numeric_input()`](https://appsilon.github.io/shiny.semantic/reference/update_numeric_input.md)
-  [`updateNumericInput()`](https://appsilon.github.io/shiny.semantic/reference/update_numeric_input.md)
   : Change numeric input value and settings
 - [`updateSelectInput()`](https://appsilon.github.io/shiny.semantic/reference/updateSelectInput.md)
   : Change the value of a select input on the client

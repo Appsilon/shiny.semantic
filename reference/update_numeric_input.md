@@ -14,16 +14,6 @@ update_numeric_input(
   max = NULL,
   step = NULL
 )
-
-updateNumericInput(
-  session = getDefaultReactiveDomain(),
-  inputId,
-  label = NULL,
-  value = NULL,
-  min = NULL,
-  max = NULL,
-  step = NULL
-)
 ```
 
 ## Arguments
@@ -55,10 +45,6 @@ updateNumericInput(
 - step:
 
   Step size.
-
-- inputId:
-
-  the same as `input_id`
 
 ## Examples
 

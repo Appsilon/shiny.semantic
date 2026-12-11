@@ -88,7 +88,7 @@ numericInput(
 
 Either \`value\` or \`placeholder\` should be defined. The inputs are
 updateable by using
-[`updateNumericInput`](https://appsilon.github.io/shiny.semantic/reference/update_numeric_input.md).
+[`updateNumericInput`](https://rdrr.io/pkg/shiny/man/updateNumericInput.html).
 
 ## Examples
 
