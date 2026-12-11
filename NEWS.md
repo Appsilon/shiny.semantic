@@ -1,5 +1,7 @@
 # shiny.semantic (development)
 
+- `updateNumericInput()` is now documented as a re-export of `shiny::updateNumericInput()`, so `R CMD check` no longer warns about a documentation mismatch when used with newer versions of shiny that add arguments (such as `placeholder`).
+
 # [shiny.semantic 0.5.1](https://github.com/Appsilon/shiny.semantic/releases/tag/0.5.1)
 
 - Fixed `range_input` now returns both lower and upper bound.
