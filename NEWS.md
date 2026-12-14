@@ -1,6 +1,6 @@
 # shiny.semantic (development)
 
-# shiny.semantic 0.5.2
+# [shiny.semantic 0.5.2](https://github.com/Appsilon/shiny.semantic/releases/tag/0.5.2)
 
 - Fixed `updateSelectInput()` not handling a named list as `choices` correctly.
 
