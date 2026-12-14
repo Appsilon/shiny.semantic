@@ -1,6 +1,8 @@
 # Changelog
 
-## shiny.semantic 0.5.2
+## [shiny.semantic 0.5.2](https://github.com/Appsilon/shiny.semantic/releases/tag/0.5.2)
+
+CRAN release: 2026-12-11
 
 - Fixed
   [`updateSelectInput()`](https://appsilon.github.io/shiny.semantic/reference/updateSelectInput.md)
